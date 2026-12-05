@@ -2,6 +2,8 @@
 
 **A 2D room design application built with Python and Pygame CE.**
 
+![RoomCraft application preview](Screenshot%202026-12-05%20182639.png)
+
 RoomCraft is a computer graphics project for designing a room layout and exploring furniture and floor color options.
 
 ## Features
