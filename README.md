@@ -1,58 +1,58 @@
+<div align="center">
+
 # RoomCraft
 
-**A 2D room design application built with Python and Pygame CE.**
+### A 2D Room Designer
 
-![RoomCraft application preview](Screenshot%202026-12-05%20182639.png)
+Built with **Python** and **Pygame CE** as a computer graphics project.
 
-RoomCraft is a computer graphics project for designing a room layout and exploring furniture and floor color options.
+<img src="Screenshot%202026-12-05%20182639.png" alt="RoomCraft application preview" width="850">
 
-## Features
+</div>
 
-- Choose from five furniture options: bed, desk, chair, sofa, and wardrobe.
-- Change the floor color between wooden, gray, and light styles.
+---
+
+## ✨ Features
+
+- Explore five furniture options: bed, desk, chair, sofa, and wardrobe.
+- Choose between wooden, gray, and light floor colors.
 - Reset the room to its initial state.
 
-## Controls
+## 🎮 Controls
 
 | Action | Control |
 |---|---|
-| Choose a floor color | Click a color button or press `1`, `2`, or `3` |
+| Change the floor color | Click a color button or press `1`, `2`, or `3` |
 | Reset the room | Click **Reset** or press `R` |
 
-## Requirements
+## 🚀 Getting started
+
+### Requirements
 
 - Python 3
 - Pygame CE 2.5.8
 
-## Run the project
-
-Install the required library:
+### Install and run
 
 ```bash
 python -m pip install pygame-ce==2.5.8
-```
-
-Start the application from the project folder:
-
-```bash
 python main.py
 ```
 
-## Project structure
+Run these commands from the project folder.
 
-| File | Description |
-|---|---|
-| `main.py` | Application entry point |
-| `room_design.py` | Room design logic |
-| `furniture.py` | Furniture-related logic |
-| `algorithms.py` | Algorithm utilities |
-| `config.py` | Project configuration |
+## 📁 Project structure
 
-## Technologies
+```text
+RoomCraft/
+├── algorithms.py
+├── config.py
+├── furniture.py
+├── main.py
+└── room_design.py
+```
+
+## 🛠 Built with
 
 - Python
 - Pygame CE
-
----
-
-Created as a computer graphics project.
