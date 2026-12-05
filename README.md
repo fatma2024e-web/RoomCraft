@@ -1,29 +1,36 @@
 # RoomCraft
 
-**A 2D room design application built with Python and Pygame.**
+**A 2D room design application built with Python and Pygame CE.**
 
-RoomCraft is a computer graphics project for creating and arranging room layouts in a simple 2D environment.
+RoomCraft is a computer graphics project for designing a room layout and exploring furniture and floor color options.
 
 ## Features
 
-- Design a room layout in 2D.
-- Work with furniture in the room.
-- Run as a Python desktop application.
+- Choose from five furniture options: bed, desk, chair, sofa, and wardrobe.
+- Change the floor color between wooden, gray, and light styles.
+- Reset the room to its initial state.
+
+## Controls
+
+| Action | Control |
+|---|---|
+| Choose a floor color | Click a color button or press `1`, `2`, or `3` |
+| Reset the room | Click **Reset** or press `R` |
 
 ## Requirements
 
 - Python 3
-- Pygame
+- Pygame CE 2.5.8
 
-## Getting started
+## Run the project
 
-Install Pygame:
+Install the required library:
 
 ```bash
-python -m pip install pygame
+python -m pip install pygame-ce==2.5.8
 ```
 
-Run the application from the project folder:
+Start the application from the project folder:
 
 ```bash
 python main.py
@@ -42,7 +49,7 @@ python main.py
 ## Technologies
 
 - Python
-- Pygame
+- Pygame CE
 
 ---
 
